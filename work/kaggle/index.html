@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kaggle survival modelling | Antony Athiban</title>
+  <meta name="description" content="How well can a model rank progression risk using only the first 99 days of observations?">
+  <meta name="theme-color" content="#0b0b0d">
+  <meta property="og:title" content="Kaggle survival modelling | Antony Athiban">
+  <meta property="og:description" content="How well can a model rank progression risk using only the first 99 days of observations?">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="../../assets/images/aa.svg">
+  <link rel="preload" href="../../assets/fonts/space-bold.woff" as="font" type="font/woff" crossorigin>
+  
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script>document.documentElement.classList.add('js'); if (location.hash) document.documentElement.classList.add('jump');</script>
+  <script src="../../assets/site.js" defer></script>
+</head>
+<body id="top" class="detail">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap topbar">
+    <a href="../../index.html#top" class="brand"><img src="../../assets/images/aa.svg" alt="" width="61" height="32">Antony Athiban</a>
+    <nav class="desktop-nav" aria-label="Main"><a href="../../index.html#work" class="nav-link">Work</a><a href="../../index.html#about" class="nav-link">About</a><a href="../../index.html#skills" class="nav-link">Skills</a><a href="../../index.html#contact" class="pill outline diagonal">Contact<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a></nav>
+    <button class="menu-trigger" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false">Menu <span></span></button>
+  </div>
+</header>
+<dialog id="menu" aria-label="Navigation menu">
+  <div class="wrap topbar"><a href="../../index.html#top" class="brand"><img src="../../assets/images/aa.svg" alt="" width="61" height="32">Antony Athiban</a><button class="menu-trigger close" autofocus>Close <span></span></button></div>
+  <nav class="wrap menu-nav" aria-label="Mobile"><a href="../../index.html#work" class="outward">Work<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a><a href="../../index.html#about" class="outward">About<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a><a href="../../index.html#skills" class="outward">Skills<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a><a href="../../index.html#contact" class="outward">Contact<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a></nav>
+  <div class="wrap menu-bottom"><div class="eyebrow">Get in touch</div>
+    <a href="mailto:antonyathibanofficial@gmail.com">antonyathibanofficial@gmail.com</a><div class="social"><a class="text-link outward " href="https://github.com/antonyathibana" target="_blank" rel="noopener noreferrer">GitHub<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a><a class="text-link outward " href="https://www.linkedin.com/in/antony-athiban-a-100870412/" target="_blank" rel="noopener noreferrer">LinkedIn<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a></div>
+  </div>
+</dialog>
+<main id="main" tabindex="-1">
+ <article class="wrap case" data-case="kaggle">
+   <div class="case-nav">
+     <a class="text-link left" href="../../index.html#kaggle"><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> All projects</a>
+     <span class="eyebrow">Modelling study</span>
+   </div>
+   <h1 class="display">Kaggle survival modelling</h1>
+   <p class="case-question">How well can a model rank progression risk using only the first 99 days of observations?</p>
+   <div class="case-content">
+     <section class="demo" aria-label="Model evaluation / Five-fold example">
+       <h2 class="eyebrow">Model evaluation / Five-fold example</h2>
+       <div class="folds" aria-label="Five rounds of cross-validation"><div class="fold-row chosen"><span>Fold 1</span><b>TEST</b><i></i><i></i><i></i><i></i></div><div class="fold-row"><span>Fold 2</span><i></i><b>TEST</b><i></i><i></i><i></i></div><div class="fold-row"><span>Fold 3</span><i></i><i></i><b>TEST</b><i></i><i></i></div><div class="fold-row"><span>Fold 4</span><i></i><i></i><i></i><b>TEST</b><i></i></div><div class="fold-row"><span>Fold 5</span><i></i><i></i><i></i><i></i><b>TEST</b></div></div>
+<div class="legend"><span>Training data</span><span>Held-out data</span></div>
+<p class="round" aria-live="polite">Round 1 tests group 1 and trains on the other four.</p>
+<div class="demo-actions"><button id="next-round">Next round</button></div>
+     </section>
+     <ol class="steps"><li><h2>Set a cutoff</h2><p>I worked on the Novartis breast cancer progression challenge on Kaggle. The 99-day cutoff defines which observations the model can use.</p></li>
+<li><h2>Compare methods</h2><p>I compared Cox models and boosted trees. In each round, I evaluated a model on a group left out of training.</p></li>
+<li><h2>Interpret the score</h2><p>The concordance index measures how often predictions rank comparable outcomes correctly. It does not give a patient’s probability of progression.</p></li>
+</ol>
+   </div>
+   <div class="reflection reveal">
+     <h2>What this taught me about forecasts</h2>
+     <p>The cutoff matters in logistics too. To evaluate a demand forecast, I would train on past orders and test on a later period. Mixing future orders into training could make performance look better than it is.</p>
+   </div>
+   <div class="case-links">
+     <a class="pill outline" href="../../index.html#contact">Contact<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a>
+     <a class="text-link next-link" href="../copilot/index.html"><span><small class="eyebrow">Next project</small>AI Supply Chain Copilot</span><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a>
+   </div>
+ </article>
+</main>
+<footer class="footer">
+  <div class="wrap endbar">
+    <a class="brand" href="#top"><img src="../../assets/images/aa.svg" width="42" height="22" alt="">Antony Athiban</a>
+    <div class="social"><a class="text-link outward " href="https://github.com/antonyathibana" target="_blank" rel="noopener noreferrer">GitHub<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a><a class="text-link outward " href="https://www.linkedin.com/in/antony-athiban-a-100870412/" target="_blank" rel="noopener noreferrer">LinkedIn<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a></div>
+    <a class="text-link up back-top" href="#top">Back to top <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a>
+  </div>
+</footer>
+</body>
+</html>

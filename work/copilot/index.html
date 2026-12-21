@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AI Supply Chain Copilot | Antony Athiban</title>
+  <meta name="description" content="Can we cover seven days of demand with stock on hand and deliveries due this week?">
+  <meta name="theme-color" content="#0b0b0d">
+  <meta property="og:title" content="AI Supply Chain Copilot | Antony Athiban">
+  <meta property="og:description" content="Can we cover seven days of demand with stock on hand and deliveries due this week?">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="../../assets/images/aa.svg">
+  <link rel="preload" href="../../assets/fonts/space-bold.woff" as="font" type="font/woff" crossorigin>
+  
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script>document.documentElement.classList.add('js'); if (location.hash) document.documentElement.classList.add('jump');</script>
+  <script src="../../assets/site.js" defer></script>
+</head>
+<body id="top" class="detail">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap topbar">
+    <a href="../../index.html#top" class="brand"><img src="../../assets/images/aa.svg" alt="" width="61" height="32">Antony Athiban</a>
+    <nav class="desktop-nav" aria-label="Main"><a href="../../index.html#work" class="nav-link">Work</a><a href="../../index.html#about" class="nav-link">About</a><a href="../../index.html#skills" class="nav-link">Skills</a><a href="../../index.html#contact" class="pill outline diagonal">Contact<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a></nav>
+    <button class="menu-trigger" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false">Menu <span></span></button>
+  </div>
+</header>
+<dialog id="menu" aria-label="Navigation menu">
+  <div class="wrap topbar"><a href="../../index.html#top" class="brand"><img src="../../assets/images/aa.svg" alt="" width="61" height="32">Antony Athiban</a><button class="menu-trigger close" autofocus>Close <span></span></button></div>
+  <nav class="wrap menu-nav" aria-label="Mobile"><a href="../../index.html#work" class="outward">Work<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a><a href="../../index.html#about" class="outward">About<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a><a href="../../index.html#skills" class="outward">Skills<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a><a href="../../index.html#contact" class="outward">Contact<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a></nav>
+  <div class="wrap menu-bottom"><div class="eyebrow">Get in touch</div>
+    <a href="mailto:antonyathibanofficial@gmail.com">antonyathibanofficial@gmail.com</a><div class="social"><a class="text-link outward " href="https://github.com/antonyathibana" target="_blank" rel="noopener noreferrer">GitHub<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a><a class="text-link outward " href="https://www.linkedin.com/in/antony-athiban-a-100870412/" target="_blank" rel="noopener noreferrer">LinkedIn<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a></div>
+  </div>
+</dialog>
+<main id="main" tabindex="-1">
+ <article class="wrap case" data-case="copilot">
+   <div class="case-nav">
+     <a class="text-link left" href="../../index.html#copilot"><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> All projects</a>
+     <span class="eyebrow">Case study</span>
+   </div>
+   <h1 class="display">AI Supply Chain Copilot</h1>
+   <p class="case-question">Can we cover seven days of demand with stock on hand and deliveries due this week?</p>
+   <div class="case-content">
+     <section class="demo" aria-label="Stock check / Example data">
+       <h2 class="eyebrow">Stock check / Example data</h2>
+       <div class="stock-math">
+  <div><span>On hand</span><b>24</b></div>
+  <div><span>Due in time</span><b id="due">12</b></div>
+  <div><span>Expected demand</span><b>50</b></div>
+</div>
+<div class="result" aria-live="polite"><strong id="gap">14 units short</strong><span id="reason">Count the 12 units arriving this week.</span></div>
+<div class="demo-actions" role="group" aria-label="Delivery timing">
+  <button aria-pressed="true">On time</button>
+  <button aria-pressed="false">Delayed a week</button>
+</div>
+     </section>
+     <ol class="steps"><li><h2>The problem</h2><p>A stock count alone cannot tell a planner whether an item will run out. Timing matters.</p></li>
+<li><h2>What I built</h2><p>I used Python and SQLite to bring inventory, sales and shipment records together for analysis. I wanted to see which items needed attention before a shortage.</p></li>
+<li><h2>How to check it</h2><p>Add 24 units on hand to the 12 due this week, then subtract 50 units of demand. The gap is 14. Delay that delivery and the gap grows to 26.</p></li>
+</ol>
+   </div>
+   <div class="reflection reveal">
+     <h2>Why timing matters</h2>
+     <p>A weekly total can hide a midweek stockout. If most orders arrive on Monday and a delivery comes on Friday, a planner needs a day-by-day view before committing stock.</p>
+   </div>
+   <div class="case-links">
+     <a class="pill outline" href="../../index.html#contact">Contact<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a>
+     <a class="text-link next-link" href="../aisleiq/index.html"><span><small class="eyebrow">Next project</small>AisleIQ WMS</span><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a>
+   </div>
+ </article>
+</main>
+<footer class="footer">
+  <div class="wrap endbar">
+    <a class="brand" href="#top"><img src="../../assets/images/aa.svg" width="42" height="22" alt="">Antony Athiban</a>
+    <div class="social"><a class="text-link outward " href="https://github.com/antonyathibana" target="_blank" rel="noopener noreferrer">GitHub<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a><a class="text-link outward " href="https://www.linkedin.com/in/antony-athiban-a-100870412/" target="_blank" rel="noopener noreferrer">LinkedIn<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a></div>
+    <a class="text-link up back-top" href="#top">Back to top <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a>
+  </div>
+</footer>
+</body>
+</html>
